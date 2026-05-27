@@ -1,29 +1,38 @@
-let digitos = [];
+let personagem = {
+    nome: "",
+    obra: "",
+    tipo: ""
+};
+while (true) {
+    personagem.nome = prompt("escolha um personagem");
 
-for (let i = 0; i < 5; i++) {
-    let numberDigitado;
-
-    while (true) {
-        numberDigitado = Number(prompt(`Insira ${i+1} digíto`))
-    
-    if (isNaN(numberDigitado)) {
-        alert("Digíto invalido");
+    if (personagem.nome.trim() == "") {
+        alert("Nome inválido")
     } else {
         break;
     }
-    
-    }
-    
-       digitos[i] = {
-        numero: numberDigitado
-       } 
+
+}
+while (true) {
+    personagem.obra = prompt("Qual obra esse personagem fez?");
+// Tirar os espaços em branco
+    if (personagem.obra.trim() == "") {
+        alert("Obra inválida")
+    } else {
+        break;
     }
 
-let mensagem = "Digítos digitados \n";
 
-    for (let i = 0; i < 5; i++) {
-        
-        mensagem += `${i + 1}º número ${digitos[i].numero} \n`
-        
+}
+while (true) {
+    personagem.tipo = prompt("Qual é o tipo de filme ?");
+// tirar os espaços em branco
+    if (personagem.tipo.trim() == "") {
+        alert("Obra inválida")
+    } else {
+        break;
     }
-    alert(mensagem)
+
+    
+}
+alert(`O nome do personagem é ${personagem.nome}, ele fez a obra* ${personagem.obra} e o tipo da obra é ${personagem.tipo}`);
